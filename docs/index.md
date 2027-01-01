@@ -2,7 +2,9 @@
 
 Web Mining and Applied NLP | Project 02 | Example Report
 
-## Overview
+## Example Project
+
+### Overview
 
 This project introduces text preprocessing
 as a foundation for natural language processing.
@@ -16,7 +18,7 @@ different preprocessing operations
 to show how cleaning decisions affect
 the representation of text.
 
-## Tools and Methods
+### Tools and Methods
 
 The project uses:
 
@@ -39,7 +41,7 @@ and applies a sequence of preprocessing operations.
 The analysis compares raw and cleaned token counts
 and identifies frequently occurring words.
 
-## Verification
+### Verification
 
 A successful execution displays:
 
@@ -53,6 +55,22 @@ and preprocessing comparison charts.
 
 Automated tests provide additional verification
 of the project's expected behavior.
+
+### Interpretation
+
+Text preprocessing transforms raw language
+into a representation suitable for analysis.
+
+Lowercasing, punctuation removal,
+and stopword filtering change the resulting
+token distribution.
+
+These operations can reduce unwanted noise,
+but they may also remove meaningful information.
+
+Understanding these tradeoffs is important
+when preparing text for traditional NLP
+and modern language-model applications.
 
 ## Perform Initial Technical Modification
 
@@ -79,21 +97,38 @@ Replace this with a description of what you observed after making the change.
 Did it match your prediction?
 Briefly explain.
 
-## Interpretation
+## Custom Project
 
-Text preprocessing transforms raw language
-into a representation suitable for analysis.
+Complete the sections that fit this project.
+Leave the others for later.
 
-Lowercasing, punctuation removal,
-and stopword filtering change the resulting
-token distribution.
+### Question
 
-These operations can reduce unwanted noise,
-but they may also remove meaningful information.
+Replace this with what you wanted to learn from the text.
 
-Understanding these tradeoffs is important
-when preparing text for traditional NLP
-and modern language-model applications.
+### Source
+
+Replace this with where the text came from and who wrote it.
+
+### Acquisition and Validation
+
+Replace this with how you collected the text and checked its structure.
+
+### Cleaning
+
+Replace this with your cleaning decisions and what they removed.
+
+### Exploration
+
+Replace this with the tokens, patterns, or measures you examined.
+
+### Findings
+
+Replace this with what you found. Include a chart or word cloud.
+
+### Limitations
+
+Replace this with what the results cannot tell you.
 
 ## Documentation Index
 
