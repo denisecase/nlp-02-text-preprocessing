@@ -29,9 +29,9 @@ import logging
 from pathlib import Path
 import re
 
-from datafun_toolkit.logger import get_logger, log_header, log_path
 import matplotlib.pyplot as plt
 import polars as pl
+from privacy_logger.logger import get_logger, log_header, log_path
 
 print("Imports complete.")
 
